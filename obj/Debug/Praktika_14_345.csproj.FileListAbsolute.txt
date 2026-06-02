@@ -1,0 +1,13 @@
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\bin\Debug\Praktika_14_345.exe.config
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\bin\Debug\Praktika_14_345.exe
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\bin\Debug\Praktika_14_345.pdb
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\obj\Debug\Praktika_14_345.csproj.AssemblyReference.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\obj\Debug\Praktika_14_345.Form1.resources
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\obj\Debug\Praktika_14_345.Properties.Resources.resources
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\obj\Debug\Praktika_14_345.csproj.GenerateResource.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\obj\Debug\Praktika_14_345.csproj.CoreCompileInputs.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\obj\Debug\Praktika_14_345.exe
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\obj\Debug\Praktika_14_345.pdb
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\obj\Debug\Praktika_14_345.exe.config
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\obj\Debug\Praktika_14_345.Form2.resources
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\Praktika_14_345\obj\Debug\Praktika_14_345.Form3.resources
